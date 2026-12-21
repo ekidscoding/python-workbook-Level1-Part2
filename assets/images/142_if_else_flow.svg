@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 320" width="480" height="320" font-family="'Source Code Pro', Consolas, 'Courier New', monospace">
+  <defs>
+    <marker id="a-grey" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#757575"/></marker>
+    <marker id="a-true" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#2e7d32"/></marker>
+    <marker id="a-false" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#c62828"/></marker>
+  </defs>
+
+  <!-- arrows -->
+  <g fill="none" stroke-width="3" stroke-linejoin="round">
+    <path d="M240,10 V38" stroke="#757575" marker-end="url(#a-grey)"/>
+    <!-- True: sleep in -->
+    <path d="M160,80 H110 V158" stroke="#2e7d32" marker-end="url(#a-true)"/>
+    <!-- False: get up at 7:00 -->
+    <path d="M320,80 H370 V158" stroke="#c62828" marker-end="url(#a-false)"/>
+    <!-- both roads meet -->
+    <path d="M110,204 V282 H158" stroke="#757575" marker-end="url(#a-grey)"/>
+    <path d="M370,204 V282 H322" stroke="#757575" marker-end="url(#a-grey)"/>
+  </g>
+
+  <!-- condition -->
+  <polygon points="160,80 240,40 320,80 240,120" fill="#fff3c4" stroke="#c9a400" stroke-width="2" stroke-linejoin="round"/>
+  <text x="240" y="80" font-size="16" fill="#222" text-anchor="middle" dominant-baseline="central">is_weekend</text>
+
+  <!-- if: only when True -->
+  <rect x="20" y="160" width="180" height="44" rx="8" fill="#d6edc4" stroke="#2e7d32" stroke-width="2"/>
+  <text x="110" y="182" font-size="16" fill="#222" text-anchor="middle" dominant-baseline="central">Спимо до обіду</text>
+
+  <!-- else: only when False -->
+  <rect x="280" y="160" width="180" height="44" rx="8" fill="#f8d7d7" stroke="#c62828" stroke-width="2"/>
+  <text x="370" y="182" font-size="16" fill="#222" text-anchor="middle" dominant-baseline="central">Встаємо о 7:00</text>
+
+  <!-- after both roads (always) -->
+  <rect x="160" y="260" width="160" height="44" rx="8" fill="#eeeeee" stroke="#757575" stroke-width="2"/>
+  <text x="240" y="282" font-size="16" fill="#222" text-anchor="middle" dominant-baseline="central">Снідаємо</text>
+
+  <!-- labels -->
+  <text x="135" y="64" font-size="15" font-weight="bold" fill="#2e7d32" text-anchor="middle" dominant-baseline="central">True</text>
+  <text x="345" y="64" font-size="15" font-weight="bold" fill="#c62828" text-anchor="middle" dominant-baseline="central">False</text>
+</svg>
