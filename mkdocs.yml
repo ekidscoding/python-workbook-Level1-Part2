@@ -11,6 +11,8 @@ theme:
     code: Source Code Pro
   features:
     - content.code.copy
+    - content.code.select
+    - content.code.annotate
     - content.tabs.link
     - toc.integrate
     - toc.follow
@@ -20,8 +22,15 @@ theme:
     - navigation.tabs.sticky
     - navigation.sections
     - navigation.expand
+  icon:
+    annotation: material/arrow-right-circle
+
+extra_css:
+  - stylesheets/extra.css
 
 markdown_extensions:
+  - admonition
+  - pymdownx.details
   - attr_list
   - pymdownx.emoji:
       emoji_index: !!python/name:material.extensions.emoji.twemoji
